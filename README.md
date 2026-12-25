@@ -22,3 +22,6 @@ Decisions to settle before demolition starts on an Oakville bathroom renovation.
 Agree a written scope, how changes are priced, and who handles permits and inspections where required.
 
 Local ideas and completed work: [bathroomrenovationsoakville.com](https://bathroomrenovationsoakville.com)
+
+For a concise companion summary, see these [Oakville ensuite planning notes](https://oakville-ensuite-planning.carrd.co/).
+
